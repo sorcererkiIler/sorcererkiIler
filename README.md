@@ -3,4 +3,4 @@
 </div>
 </div>
 <p align="center"> </p>
-<p align="center"><a href= "https://pronouns.cc/@tojis">prns.cc</a>      <a href= "https://rentry.co/tcji">rentry</a>      <a href= "https://github.com/toewrestlergod3000">main</a></p>
+<p align="center"><a href= "https://pronouns.cc/@tojis">prns.cc</a>      <a href= "https://rentry.co/tcji">rentry</a>      <a href= "https://skuna.straw.page">strawpage</a>      <a href= "https://github.com/toewrestlergod3000">main</a></p>
