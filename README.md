@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://file.garden/amCuDGcSQR36Di_1/image_2026-12-15_000907306.png"width="490"/>
+    <img src="https://i.pinimg.com/1200x/fe/27/61/fe2761aec8c4ccc4f55af35d7acb42aa.jpg"width="490"/>
 </div>
 </div>
 <p align="center"> </p>
